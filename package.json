@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-style-clone-server",
+  "version": "1.0.0",
+  "description": "Personal WhatsApp Style Clone 24/7 Server (Zero Dependencies)",
+  "main": "whatsapp-style-clone-server.js",
+  "scripts": {
+    "start": "node whatsapp-style-clone-server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
